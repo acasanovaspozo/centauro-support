@@ -1,33 +1,69 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Centauro conecta con tu Elegoo Centauri Carbon 2 por la red local para consultar su estado, cámara y controles.">
-  <title>Centauro — Control local de impresión 3D</title>
-  <link rel="stylesheet" href="site.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Centauro conecta con tu Elegoo Centauri Carbon 2 por la red local para consultar su estado, cámara y controles.">
+<meta name="theme-color" content="#0759df">
+<title>Centauro — Control local de impresión 3D</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%230759df'/%3E%3Cstop offset='.6' stop-color='%2300a7c7'/%3E%3Cstop offset='1' stop-color='%23ff7a1a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Cpath d='M18 14h28v30H18zM25 44h14l-3 8h-8z' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <header class="topbar"><div class="wrap nav">
-    <a class="brand" href="./">Centauro</a>
-    <nav class="navlinks" aria-label="Principal">
-      <a href="privacy.html">Privacidad</a><a href="support.html">Soporte</a>
-    </nav>
-  </div></header>
-  <main class="wrap">
-    <section class="hero">
-      <div class="eyebrow">Para Elegoo Centauri Carbon 2</div>
-      <h1>Tu impresora.<br>Tu red local.</h1>
-      <p class="lead">Centauro te permite consultar el estado de impresión, temperaturas y cámara desde el iPhone o iPad conectado a la misma red.</p>
-      <div class="actions"><a class="button" href="support.html">Cómo empezar</a><a class="button secondary" href="privacy.html">Leer la política de privacidad</a></div>
-    </section>
-    <section class="grid" aria-label="Funciones">
-      <div class="card"><h2>Conexión local</h2><p>Busca la impresora en la red o permite introducir su dirección IP y código de acceso.</p></div>
-      <div class="card"><h2>Estado y cámara</h2><p>Consulta el trabajo actual y abre el vídeo local cuando estés en la red de la impresora.</p></div>
-      <div class="card"><h2>Widgets</h2><p>Revisa el progreso o una captura de cámara desde la pantalla de inicio y la pantalla bloqueada.</p></div>
-    </section>
-    <p class="muted" style="margin:24px 2px 0;font-size:13px">Centauro es una aplicación independiente y no está afiliada a Elegoo.</p>
-  </main>
-  <footer class="footer"><div class="wrap footer-inner"><span>Centauro · Aplicación independiente</span><span><a href="privacy.html">Privacidad</a> · <a href="support.html">Soporte</a></span></div></footer>
-</body>
-</html>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="./"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h14v13H5zM9 16h6l-1.5 5h-3zM8 7h8"/></svg></span>Centauro</a>
+<nav class="navlinks" aria-label="Principal"><a href="#funciones">Funciones</a><a href="support.html">Soporte</a><a href="privacy.html">Privacidad</a></nav>
+</div></header>
+<main class="wrap" id="contenido">
+<section class="hero">
+<div>
+<div class="eyebrow">Para Elegoo Centauri Carbon 2</div>
+<h1>Tu impresora.<br><span class="grad">Tu red local.</span></h1>
+<p class="lead">Centauro te permite consultar el estado de impresión, temperaturas y cámara desde el iPhone o iPad conectado a la misma red.</p>
+<div class="actions"><a class="button" href="support.html">Cómo empezar</a><a class="button secondary" href="#funciones">Ver funciones</a></div>
+<div class="trust"><span>Sin cuenta</span><span>Sin servidor del desarrollador</span><span>iPhone y iPad</span></div>
+</div>
+<div class="phone" aria-label="Ejemplo visual de Centauro mostrando una impresión en curso">
+<div class="screen">
+<div class="small">CENTAURO · RED LOCAL</div>
+<div class="status"><strong>Centauri Carbon 2</strong><span class="pill">Imprimiendo</span></div>
+<div class="printer" aria-hidden="true"><span class="nozzle"></span><span class="layer"></span></div>
+<div class="status"><span>Progreso</span><strong>68%</strong></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="metrics">
+<div class="metric"><span>Boquilla</span><b>220 °C</b></div>
+<div class="metric"><span>Cama</span><b>60 °C</b></div>
+<div class="metric"><span>Cámara</span><b>En directo</b></div>
+<div class="metric"><span>Conexión</span><b>Local</b></div>
+</div>
+</div></div>
+</section>
+
+<section class="section" id="funciones">
+<div class="section-head"><div class="eyebrow">Todo a la vista</div><h2>Control cercano, sin rodeos</h2><p>La información importante de tu impresión, directamente entre tu dispositivo y la impresora.</p></div>
+<div class="grid">
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/></svg></div><h3>Conexión local</h3><p>Busca la impresora en la red o permite introducir su dirección IP y código de acceso.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V9M10 19V5M16 19v-8M22 19H2"/></svg></div><h3>Estado y temperaturas</h3><p>Consulta el trabajo actual, su progreso y las temperaturas mientras imprime.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 10 6-3v10l-6-3"/><rect x="3" y="6" width="12" height="12" rx="3"/></svg></div><h3>Cámara local</h3><p>Abre el vídeo local cuando estés en la red de la impresora.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div><h3>Widgets</h3><p>Revisa el progreso o una captura de cámara desde la pantalla de inicio y la pantalla bloqueada.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div><h3>Live Activities</h3><p>Sigue el trabajo en curso de un vistazo, sin abrir la app.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Controles protegidos</h3><p>El código de acceso se guarda en el llavero de iOS y los controles de máquina se desbloquean en la app.</p></div>
+</div>
+</section>
+
+<section class="band">
+<div class="eyebrow" style="color:#7de8f7">Empieza en minutos</div>
+<h2>Conecta. Mira. Imprime tranquilo.</h2>
+<p>Centauro funciona dentro de tu red local: no necesita cuenta ni un servidor intermedio del desarrollador.</p>
+<div class="steps">
+<div class="step"><b>1</b><h3>Activa LAN Only</h3><p>En tu Elegoo Centauri Carbon 2, conectada a la misma Wi-Fi.</p></div>
+<div class="step"><b>2</b><h3>Permite la red local</h3><p>Abre Centauro y acepta el permiso que solicita iOS.</p></div>
+<div class="step"><b>3</b><h3>Busca tu impresora</h3><p>Automáticamente o introduciendo su IP y código de acceso.</p></div>
+</div>
+<div class="actions"><a class="button" href="support.html">Guía de conexión</a><a class="button secondary" style="color:#fff;border-color:rgba(255,255,255,.55)" href="privacy.html">Privacidad local</a></div>
+</section>
+
+<p class="disclaimer">Centauro es una aplicación independiente y no está afiliada a Elegoo.</p>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© 2026 Adrià Casanovas Pozo · Centauro</span><span><a href="support.html">Soporte</a> · <a href="privacy.html">Privacidad</a></span></div></footer>
+</body></html>
